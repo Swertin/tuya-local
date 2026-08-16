@@ -4,6 +4,14 @@ products:
     model: S1-B
   - id: yv6mex3wufrtn0eo
     model: Smart-Dim
+  - id: tkbsszh3ee9grjdp
+    manufacturer: Groplanner
+    model: GLO-01
+    name: LED grow light
+  - id: 3mfowqifdbnrldlr
+    manufacturer: Groplanner
+    model: LS-GLC
+    name: LED grow light
 entities:
   - entity: light
     dps:
